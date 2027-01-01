@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SaiharishDesigns | Engineering projects</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* Change these colors to restyle the whole site */
+:root{--paper:#f3f6f8;--ink:#14324a;--muted:#526b7e;--line:#a9bccb;--accent:#c2480c;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--paper:#0f2231;--ink:#e4eef5;--muted:#9fb6c8;--line:#3a566c;--accent:#ff8a4c;color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif}
+.wrap{max-width:860px;margin:auto;padding:0 20px}
+h1,h2,h3{font-family:'Barlow Condensed',system-ui,sans-serif;line-height:1.1;margin:0 0 .4em}
+h1{font-size:clamp(2.6rem,9vw,4.8rem)}
+h2{font-size:2.2rem}
+h3{font-size:1.4rem;margin-top:1.4em}
+a{color:var(--accent)}
+nav{display:flex;gap:20px;flex-wrap:wrap;padding-top:18px;padding-bottom:18px}
+section{padding:48px 0;border-top:1px solid var(--line)}
+/* Title block, like the corner of an engineering drawing */
+.block{display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--ink);margin:28px 0 0}
+.block div{padding:10px 14px;border-right:1px solid var(--line)}
+.block div:last-child{border:0}
+.block small{display:block;color:var(--muted)}
+details{border:2px solid var(--ink);margin-bottom:18px;padding:0 20px}
+summary{cursor:pointer;padding:16px 0;font:600 1.7rem 'Barlow Condensed',system-ui,sans-serif}
+.timeline{list-style:none;padding:0 0 0 20px;border-left:2px solid var(--accent)}
+.timeline li{margin-bottom:16px}
+.timeline time{display:block;font-weight:600}
+.photo{border:2px dashed var(--line);color:var(--muted);text-align:center;padding:48px 16px}
+img,video{max-width:100%}
+@media (max-width:560px){.block{grid-template-columns:1fr}.block div{border-right:0;border-bottom:1px solid var(--line)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+
+<header style="padding:40px 0 56px">
+  <h1 style="overflow-wrap:anywhere">SaiharishDesigns</h1>
+  <p>One or two sentences about what you like to design and what you're learning now.</p>
+  <div class="block">
+    <div><small>Focus</small>Mechanical design</div>
+    <div><small>Tools</small>CAD, 3D printing, code</div>
+    <div><small>Last updated</small>January 2027</div>
+  </div>
+</header>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <!-- To add a project, copy everything from <details> to </details> -->
+  <details open>
+    <summary>Four-bar linkage servo grabber</summary>
+    <p>A build log for a servo-driven grabber that uses a four-bar linkage to open and close. Entries run from oldest to newest.</p>
+    <ol class="timeline">
+      <!-- ENTRY START: copy from here to ENTRY END, paste below, then edit -->
+      <li>
+        <time datetime="2026-12-29">December 29, 2026</time>
+        <h3 style="margin-top:.2em">Prototype 1: the mechanism</h3>
+        <p>My first CAD prototype focuses only on the linkage mechanism. The pinhole clearance was far too small, and the prototype was very fragile.</p>
+        <img src="grabber-cad.png" alt="CAD model of the grabber: two meshing gears driving two mirrored linkage arms" style="display:block;margin:auto;max-height:480px;height:auto">
+        <p><a href="https://cad.onshape.com/documents/53a041be015fd606eee50fc7/w/fe3b93450e47668cb1bb2fa5/e/9f55d6be66760a237181803b?renderMode=0&amp;uiState=6b3756c9293382a83f3745dc" target="_blank" rel="noopener">View the CAD in Onshape</a></p>
+      </li>
+      <!-- ENTRY END -->
+    </ol>
+  </details>
+
+  <details>
+    <summary>Your next project</summary>
+    <p>What problem does it solve, and what were the limits?</p>
+    <div class="photo">Add a photo or sketch</div>
+    <h3>Timeline</h3>
+    <ol class="timeline"><li><time>Date</time>What you did and what happened.</li></ol>
+    <h3>Files</h3>
+    <p><a href="#">CAD files</a><br><a href="#">Code</a></p>
+  </details>
+</section>
+
+<section id="about">
+  <h2>About me</h2>
+  <p>Your school or program, teams you're on, skills you've practiced, and what you want to build next.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p><a href="mailto:you@example.com">you@example.com</a><br><a href="https://github.com/yourusername">GitHub</a></p>
+</section>
+</div>
+</body>
+</html>
